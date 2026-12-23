@@ -1,6 +1,7 @@
 # Library App
 
 A small book library interface built with React and local book data.
+**Live Demo:** https://library-ofbooks.netlify.app/
 
 ## Features
 - Book cards with cover, title, author, language and page count
